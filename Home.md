@@ -1,1 +1,6 @@
-Welcome to the wiki wiki!
+# 概要
+アプリ開発プロジェクトにおける wiki の最適解を作成する
+
+
+# 前提
+Backlog で管理していた wiki を Github 用に最適構造に改修していきたい。
